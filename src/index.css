@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+body {
+  @apply bg-slate-950 font-sans antialiased;
+}
+
+/* Range slider with a gradient fill up to the current value (--progress). */
+.range-slider {
+  @apply h-1.5 w-full cursor-pointer appearance-none rounded-full;
+  background: linear-gradient(
+    to right,
+    var(--color-violet-500),
+    var(--color-cyan-400) var(--progress),
+    rgb(255 255 255 / 0.1) var(--progress)
+  );
+}
+
+.range-slider::-webkit-slider-thumb {
+  @apply size-4 appearance-none rounded-full border-2 border-white bg-violet-500 shadow-[0_0_12px_var(--color-violet-500)];
+}
+
+.range-slider::-moz-range-thumb {
+  @apply size-4 rounded-full border-2 border-white bg-violet-500 shadow-[0_0_12px_var(--color-violet-500)];
+}
+
+.range-slider:focus-visible {
+  @apply outline-2 outline-offset-4 outline-violet-400;
+}
