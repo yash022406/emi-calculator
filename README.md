@@ -77,3 +77,7 @@ The conversion between slider position and amount is in `utils/sliderScale.js`. 
 | Tenure        | 1 – 30 years (or 1 – 360 months), whole numbers only |
 
 Empty fields, text that isn't a number, negative numbers and values outside these ranges are rejected. Each bad field shows an error message, and the results stay hidden until every field is valid.
+
+## Screenshot
+
+![EMI Calculator screenshot](docs/screenshot.png)
