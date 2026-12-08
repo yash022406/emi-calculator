@@ -1,8 +1,8 @@
 # EMI Calculator
 
-A small, responsive loan EMI calculator built with **React 19**, **Vite** and **Tailwind CSS v4**.
+**Live demo:** https://emi-calculator-drab-psi.vercel.app/
 
-Enter a loan amount, an annual interest rate and a tenure. You get the monthly EMI, the total interest and the total amount payable as you type, with a chart showing how much of the total is principal and how much is interest.
+A small, responsive loan EMI calculator built with **React 19**, **Vite** and **Tailwind CSS v4**.
 
 ## Features
 
